@@ -1,0 +1,6 @@
+{
+  "name": "Farm2Fresh — Smart Food Safety & Traceability",
+  "description": "End-to-End Cold-Chain & Food Traceability Platform with smart storage monitoring, solar resilience, QR digital journey verification, AI spoilage prediction, SatyaTrace anti-misinformation truth guard, and zero-loss disaster recovery ledger.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

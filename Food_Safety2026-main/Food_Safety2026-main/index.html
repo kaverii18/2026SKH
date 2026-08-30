@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Farm2Fresh — Smart Food Safety & Traceability</title>
+    <meta name="description" content="End-to-End Cold-Chain & Food Traceability Platform with smart storage monitoring, solar resilience, QR digital journey verification, AI spoilage prediction, SatyaTrace anti-misinformation truth guard, and zero-loss disaster recovery ledger." />
+    <meta property="og:title" content="Farm2Fresh — Smart Food Safety & Traceability" />
+    <meta property="og:description" content="End-to-End Cold-Chain & Food Traceability Platform with smart storage monitoring, solar resilience, QR digital journey verification, AI spoilage prediction, SatyaTrace anti-misinformation truth guard, and zero-loss disaster recovery ledger." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      (function() {
+        try {
+          var _origFetch = (typeof window !== 'undefined' && window.fetch) ? window.fetch.bind(window) : (typeof fetch === 'function' ? fetch.bind(window) : null);
+          var _customFetch = _origFetch;
+          
+          var setupFetch = function(obj) {
+            if (!obj) return;
+            try {
+              Object.defineProperty(obj, 'fetch', {
+                get: function() {
+                  return _customFetch || _origFetch;
+                },
+                set: function(val) {
+                  _customFetch = val;
+                },
+                configurable: true,
+                enumerable: true
+              });
+            } catch (e) {
+              // ignore definition errors
+            }
+          };
+
+          if (typeof window !== 'undefined') {
+            setupFetch(window);
+            if (typeof Window !== 'undefined' && Window.prototype) {
+              setupFetch(Window.prototype);
+            }
+          }
+          if (typeof globalThis !== 'undefined') {
+            setupFetch(globalThis);
+          }
+        } catch (err) {
+          // ignore
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FDFCF8] text-[#2D3129] antialiased selection:bg-[#4A7C44] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
